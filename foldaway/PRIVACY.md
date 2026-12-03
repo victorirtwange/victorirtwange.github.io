@@ -1,6 +1,6 @@
 # Foldaway privacy policy
 
-*Last updated: 4 October 2026*
+*Last updated: 3 December 2026*
 
 **In short:** Foldaway keeps everything on your own computer. It has no server, no account, no
 analytics and no ads, and it never sells anything about you. By itself, it sends nothing anywhere
@@ -28,8 +28,9 @@ menu loads that menu's icons from Google, with nothing about you.
   whether or not the question is on, so it's ready whenever it is). You can turn the question
   off in Settings ("When I close a saved tab, ask whether to remove it from its folder").
 - **A background picture, if you choose one.** Foldaway keeps a smaller copy in its storage on
-  your computer, to show behind your folders, with two colours picked out of it on your computer
-  for "Colours from your picture". It's never uploaded, and it isn't part of backups.
+  your computer, to show behind your folders, with two colours picked out of it for "Colours from
+  your picture" and a tiny map of where it's light and dark (so the text on it can be kept
+  readable), both worked out on your computer. It's never uploaded, and it isn't part of backups.
 - **The tabs you keep open.** When you choose "Keep this tab open", Foldaway notes that tab and
   the address it's on, on your computer, so that putting tabs away leaves it alone, even after
   Chrome restarts (it's found again by its address). It's forgotten once you close the tab.
