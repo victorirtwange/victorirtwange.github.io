@@ -1,12 +1,15 @@
 # Foldaway privacy policy
 
-*Last updated: 3 December 2026*
+*Last updated: 5 December 2026*
 
 **In short:** Foldaway keeps everything on your own computer. It has no server, no account, no
 analytics and no ads, and it never sells anything about you. By itself, it sends nothing anywhere
 unless you turn on the weather: then your chosen city's rough position goes to MET Norway for the
 forecast, and what you type to find your city goes to Photon (by Komoot). Opening its Google apps
 menu loads that menu's icons from Google, with nothing about you.
+
+Foldaway works the same way in Google Chrome, Microsoft Edge and Opera (Opera GX too). Below,
+"Chrome" stands for whichever of them you use (Edge calls bookmarks "favorites").
 
 ## What Foldaway handles, and why
 
@@ -118,7 +121,8 @@ folders. Neither sends anything anywhere.
 permission first. While it's on, Foldaway writes your folders' names and their tabs' titles and
 addresses into a "Foldaway" folder in your Chrome bookmarks and keeps it up to date. From there,
 your bookmarks are Chrome's: it stores them on your computer and, if you use Chrome sync, syncs
-them with your Google account, as it does all your bookmarks. Foldaway itself sends nothing
+them with your Google account, as it does all your bookmarks (in Edge, Edge sync and your Microsoft
+account; in Opera, Opera sync and your Opera account). Foldaway itself sends nothing
 anywhere. Turning it off stops the copying and gives the permission back; the copy stays in your
 bookmarks until you delete it. **Import** can read it back (asking for the permission if it
 isn't on).
@@ -146,7 +150,9 @@ until you delete it.
 
 Foldaway's use of this information follows the
 [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/policies),
-including its Limited Use requirements.
+including its Limited Use requirements, and the
+[Microsoft Edge Add-ons](https://learn.microsoft.com/legal/microsoft-edge/extensions/developer-policies) and
+[Opera add-ons](https://help.opera.com/en/extensions/publishing-guidelines/) policies.
 
 ## Changes
 
